@@ -1,5 +1,8 @@
 # Quillbox — Collaborative Document Workspace
 
+**Live Demo:** https://quillbox-pgmk.onrender.com/  
+**Repository:** https://github.com/shubhamrana47/quillbox
+
 Quillbox is a focused, full-stack rich-text document workspace built with **React, TypeScript, TipTap, Express, and SQLite (`node:sqlite`)**. It prioritizes a calm, coherent editing experience, practical file import (`.txt`, `.md`, `.docx`), role-based sharing (`owner`, `editor`, `viewer`), and durable persistence.
 
 ---

@@ -1,0 +1,3 @@
+Additional Notes
+
+Remember to check the Share modal to confirm collaborator permissions before publishing externally.

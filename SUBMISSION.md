@@ -13,7 +13,8 @@
 ---
 
 ## Live Deployment URL
-- **Live Product URL:** `<PASTE_YOUR_DEPLOYED_RENDER_OR_RAILWAY_URL_HERE>`
+- **Live Product URL:** https://quillbox-pgmk.onrender.com/
+- **GitHub Repository:** https://github.com/shubhamrana47/quillbox
 - **Walkthrough Video URL:** See `WALKTHROUGH_VIDEO_URL.txt`
 
 ---
