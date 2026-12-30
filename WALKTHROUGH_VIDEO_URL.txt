@@ -1,0 +1,10 @@
+Walkthrough Video URL:
+<PASTE_YOUR_UNLISTED_LOOM_OR_YOUTUBE_LINK_HERE>
+
+---
+Suggested 3–5 Minute Recording Outline (delete before submitting if preferred):
+1. (0:00–0:45) Main user flow: Open Quillbox as Maya Lin, create a new doc, rename it inline, apply H1/H2, Bold, Italic, Underline, and Bulleted/Numbered lists, then refresh the page to show SQLite persistence.
+2. (0:45–1:45) File upload: Click "Import file", show supported types (.txt, .md, .docx), import a .md or .txt file into a new editable document, then demonstrate "Append file" into an existing draft and Export to Markdown.
+3. (1:45–2:45) Sharing & roles: Open Share modal on "Q3 Product Launch Brief", show Alex (Can edit) and Samira (View only), switch sidebar account to Samira (show "Shared with you" section + read-only lock banner), then switch to Alex (edit content and save).
+4. (2:45–3:45) Architecture & deliberate scope cuts: Explain Express + native node:sqlite + TipTap + sanitize-html, why real-time CRDTs and OAuth were intentionally cut, and run `npm test` in terminal to show automated tests passing.
+5. (3:45–4:30) AI workflow: Share how AI accelerated scaffolding & test coverage, and what you changed/rejected (e.g., switching to native node:sqlite, tightening editor vs owner rename permissions, editorial UI refinement).
