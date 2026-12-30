@@ -1,37 +1,8 @@
-Walkthrough Video URL:
-<PASTE_YOUR_UNLISTED_LOOM_OR_YOUTUBE_LINK_HERE>
+Walkthrough Video URL (3m 34s Narrated End-to-End Demo — Public View Link):
+https://drive.google.com/file/d/1GDGWS2jhrVp6HH3MNauqQbKnkbJwPDsF/view?usp=sharing
 
-Supplementary Silent Screen Demo (included in repo):
-demo/quillbox-live-demo.mp4
+Live Product URL:
+https://quillbox-pgmk.onrender.com/
 
-====================================================================
-3–5 MINUTE SPOKEN WALKTHROUGH SCRIPT (for Loom / Unlisted YouTube)
-Live URL to screen-share: https://quillbox-pgmk.onrender.com/
-====================================================================
-
-[0:00 – 0:45] Intro & Main User Flow
-- "Hi, I'm Shubham Rana, and this is Quillbox — a scoped full-stack collaborative document workspace I built with React, TypeScript, TipTap, Express, and SQLite."
-- Open https://quillbox-pgmk.onrender.com/ (signed in as Maya Lin).
-- Click "New doc", rename it inline to "Sprint Demo Notes", and type a short heading + Bold, Italic, Underline, and a Bulleted list.
-- Point out auto-save ("Saved") and hit Refresh to show the formatted HTML persists cleanly from SQLite.
-
-[0:45 – 1:45] File Upload & Markdown Export
-- Click "Import file" and highlight the clearly stated supported formats: .txt, .md, and .docx (up to 5 MB).
-- Upload `demo-files/onboarding-guide.md` as a new document — show headings and lists converted into editable rich text.
-- Click "Append file" in the toolbar and upload `demo-files/appendix-notes.txt` to show importing into an existing draft.
-- Click "Export" in the header to download a clean Markdown (.md) file.
-
-[1:45 – 2:45] Sharing & Role-Based Access Control
-- Open "Q3 Product Launch Brief" and click "Share" to show Maya (Owner), Alex Rivera (Can edit), and Samira Patel (View only).
-- Use the left-sidebar Account Switcher to switch to Samira Patel: point out the separate "Shared with you" section, the teal "View only" badge, the read-only banner, and disabled formatting buttons (enforced server-side with 403 Forbidden).
-- Switch to Alex Rivera to show "Can edit" access (can edit body, cannot rename/delete/manage shares).
-
-[2:45 – 3:35] Key Decisions & What I Intentionally Deprioritized
-- Architecture: Single full-stack Node service serving both the Express API and Vite build on Render; Node's built-in `node:sqlite` avoids native C++ build failures and paid DB dependencies; TipTap gives reliable ProseMirror editing; `sanitize-html` prevents XSS on edits and file imports.
-- Deprioritized intentionally: Real-time CRDT multi-cursor sync and full OAuth — prioritized rock-solid persistence, server-enforced permissions, and zero-friction reviewer testing instead.
-- Mention automated integration tests (`npm test` — 3/3 passing against in-memory SQLite covering CRUD/XSS, file import validation, and owner/editor/viewer RBAC).
-
-[3:35 – 4:15] AI-Native Workflow
-- Used Antigravity (Gemini) to accelerate end-to-end TypeScript scaffolding, integration tests, and a two-pass UI critique.
-- Changed/rejected AI defaults: switched from `better-sqlite3` to native `node:sqlite` for clean cross-platform deploys, tightened `PATCH /api/documents/:id` so editors can't rename owner documents, and refined the UI into a quiet editorial sheet.
-- Verified via `npm test`, `npm run build`, and live end-to-end testing on Render.
+Google Drive Submission Folder:
+https://drive.google.com/drive/folders/1iiOXx3fCkoSgi1dAoqQACPsf3zZfTN8k?usp=sharing

@@ -12,10 +12,11 @@
 
 ---
 
-## Live Deployment URL
+## Live Deployment & Submission Links
 - **Live Product URL:** https://quillbox-pgmk.onrender.com/
+- **Google Drive Submission Folder:** https://drive.google.com/drive/folders/1iiOXx3fCkoSgi1dAoqQACPsf3zZfTN8k?usp=sharing
+- **Walkthrough Video URL (3m 34s):** https://drive.google.com/file/d/1GDGWS2jhrVp6HH3MNauqQbKnkbJwPDsF/view?usp=sharing
 - **GitHub Repository:** https://github.com/shubhamrana47/quillbox
-- **Walkthrough Video URL:** See `WALKTHROUGH_VIDEO_URL.txt`
 
 ---
 
